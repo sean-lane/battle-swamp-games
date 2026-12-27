@@ -14,6 +14,19 @@
                       "sha256":  "3a505a9fd80ed41605fa3ff48a0929cb9b21464cd50dcb2bc88c271ad8fa6757",
                       "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/bullet-v0.1.0/bullet-0.1.0-win64.zip",
                       "icon":  "icons/bullet.png"
+                  },
+                  {
+                      "id":  "of-men",
+                      "name":  "Of Men",
+                      "version":  "0.2.0",
+                      "released":  "2026-12-27",
+                      "description":  "A hard first-person roguelike. Scavenge the ruins of a world the machines still watch, fight one boss per area, and build up your camp between runs.",
+                      "notes":  "- Every run now starts beside a shed with a free starter weapon inside.\n- Fewer enemies in each area: about 3x the original numbers, down from 5x.\n- Runs now cross five stages, each ending in a boss.\n- 40 new weapons, and charms that give you something good at a price.\n- A new, easier to read pack screen. Crafting materials no longer take up space.\n- Clearer menus and tooltips, and every character now talks in their own way.\n\nBefore first start:\nThe first start prepares graphics and can take up to a minute. Later starts are quicker. This is an early alpha: expect bugs.",
+                      "exe":  "OfMen.exe",
+                      "size":  630408264,
+                      "sha256":  "11f10a562bf0f29a967292eb27040252d3e4e3952b69bc4bb9610a368f86b3c1",
+                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/of-men-v0.2.0/of-men-0.2.0-win64.zip",
+                      "icon":  "icons/of-men.png"
                   }
               ],
     "launcher":  {
