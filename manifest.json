@@ -27,6 +27,19 @@
                       "sha256":  "11f10a562bf0f29a967292eb27040252d3e4e3952b69bc4bb9610a368f86b3c1",
                       "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/of-men-v0.2.0/of-men-0.2.0-win64.zip",
                       "icon":  "icons/of-men.png"
+                  },
+                  {
+                      "id":  "free-press",
+                      "name":  "Free Press",
+                      "version":  "0.3.0",
+                      "released":  "2026-12-27",
+                      "description":  "Drive a small Pennsylvania county, chase its strangest true stories, and run a tiny newspaper. How honest it stays is up to you.",
+                      "notes":  "- Live scenes: get to a fire, wreck or crime while it is happening, and live-blog it for followers. Get closer and rant more for better numbers, until somebody walks you out.\n- Showdowns: argue one-on-one with the people you have wronged. Soften them up, then hit home.\n- People are where they work by the hour, and you can go into every building.\n- Days run faster, and the first paper to sell an incident gets the money.\n- Public records are now kept at county offices. Go and read them, check a claim, then confront your source.\n- Quick filing: a story can go from lead to print in a few button presses, with no typing.\n- An on-screen keyboard for handhelds, and menus that work properly with a d-pad.\n- An editor for reading and rewriting every story in the game.\n- The optional AI model can be downloaded from inside the game.\n- Fixed: a new game no longer starts with the opening story listed twice.\n\nBefore first start:\nThe first start asks about downloading an AI model that reads your stories (0.7 GB, or 2.5 GB for a graphics card with 4 GB of memory). It is optional: choose \"Not now\" and the game runs on its built-in rules. You can get it later in Settings.",
+                      "exe":  "FreePress.exe",
+                      "size":  64711605,
+                      "sha256":  "dee2a3ba1dc97a201333c7ea172e9cbb18b1dbec04944c6ab03cbe4d17ecf697",
+                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/free-press-v0.3.0/free-press-0.3.0-win64.zip",
+                      "icon":  "icons/free-press.png"
                   }
               ],
     "launcher":  {
