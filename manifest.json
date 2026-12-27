@@ -5,10 +5,17 @@
 
               ],
     "launcher":  {
-                     "version":  "1.0.2",
-                     "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/launcher-v1.0.2/BattleSwampGamesLauncher.exe",
-                     "size":  71680,
-                     "sha256":  "ccc7ca2a9b276ba767b1a489e60daad0174cd69133ef91ff1fd3cffd0b950dc3"
+                     "version":  "1.0.5",
+                     "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/launcher-v1.0.5/BattleSwampGamesLauncher.exe",
+                     "size":  130560,
+                     "sha256":  "925c0190b5e396990189d889faa4efe1f5cd2f5f5d2ac28e519dce1cb6ca88d3"
                  },
-    "shareUrl":  "https://github.com/sean-lane/battle-swamp-games/raw/main/BattleSwampGamesLauncher.exe"
+    "shareUrl":  "https://github.com/sean-lane/battle-swamp-games/raw/main/BattleSwampGamesLauncher.exe",
+    "services":  [
+                     {
+                         "name":  "Multiplayer service",
+                         "url":  "https://rendezvous.battleswamp.workers.dev/",
+                         "expect":  "rendezvous"
+                     }
+                 ]
 }
