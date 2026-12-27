@@ -2,13 +2,25 @@
     "schema":  1,
     "title":  "Battle Swamp Games Launcher",
     "games":  [
-
+                  {
+                      "id":  "bullet",
+                      "name":  "Bullet",
+                      "version":  "0.1.0",
+                      "released":  "2026-12-27",
+                      "description":  "You are the bullet. Steer one slow-motion shot around cover, off walls and through night-time puzzle rooms to knock down every guard.",
+                      "notes":  "- Simulator: wireframe shooting stages in an old-school VR look, with a new layout every time.\n- Concept levels: ten experimental levels, each with a different way to play.\n- The air wave around your bullet now shows how much momentum is left: blue, green, yellow, orange, then red just before it stops.\n- Space or Enter fires on the keyboard. Mouse and gamepad work too.\n- The title screen has a new look, and the world map has been tidied up.\n\nBefore first start:\n- Early test version: expect rough edges. The menu still shows the level editor and developer screens; you can ignore them.\n- The game explains nothing in words. Watch the room and try things.\n- Aim with WASD, the arrow keys or a mouse drag. Fire with Space, Enter or by letting go of the mouse. Steer in flight with the same keys or a drag.\n- You shoot cartoon guards, who tumble over. There is no blood.\n- Windows may warn that the publisher is unknown, because the game is not signed.",
+                      "exe":  "Bullet.exe",
+                      "size":  410363870,
+                      "sha256":  "3a505a9fd80ed41605fa3ff48a0929cb9b21464cd50dcb2bc88c271ad8fa6757",
+                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/bullet-v0.1.0/bullet-0.1.0-win64.zip",
+                      "icon":  "icons/bullet.png"
+                  }
               ],
     "launcher":  {
-                     "version":  "1.0.5",
-                     "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/launcher-v1.0.5/BattleSwampGamesLauncher.exe",
+                     "version":  "1.0.6",
+                     "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/launcher-v1.0.6/BattleSwampGamesLauncher.exe",
                      "size":  130560,
-                     "sha256":  "925c0190b5e396990189d889faa4efe1f5cd2f5f5d2ac28e519dce1cb6ca88d3"
+                     "sha256":  "b158eb8b7d5c111f6fd8db2dba897cb54fcc5455f72cd658414e70925b4337bd"
                  },
     "shareUrl":  "https://github.com/sean-lane/battle-swamp-games/raw/main/BattleSwampGamesLauncher.exe",
     "services":  [
