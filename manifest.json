@@ -1,0 +1,13 @@
+{
+    "schema":  1,
+    "title":  "Battle Swamp Games Launcher",
+    "games":  [
+
+              ],
+    "launcher":  {
+                     "version":  "1.0.0",
+                     "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/launcher-v1.0.0/BattleSwampGamesLauncher.exe",
+                     "size":  54784,
+                     "sha256":  "f251ef6446afefbe9eb7e96a17ec773e21c96fb08f5a7b807598386701482a77"
+                 }
+}
