@@ -40,6 +40,19 @@
                       "sha256":  "dee2a3ba1dc97a201333c7ea172e9cbb18b1dbec04944c6ab03cbe4d17ecf697",
                       "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/free-press-v0.3.0/free-press-0.3.0-win64.zip",
                       "icon":  "icons/free-press.png"
+                  },
+                  {
+                      "id":  "composerlab",
+                      "name":  "ComposerLab",
+                      "version":  "0.12.0",
+                      "released":  "2026-12-27",
+                      "description":  "A music studio for making songs with friends. Build tracks with synths, drums, recordings and effects, then join a lobby to hear and remix each other\u0027s work.",
+                      "notes":  "- New Theme Song wizard: give it a short tune and it builds a whole pop song around it, part by part.\n- Song Builder: name bars as verse, chorus and so on, then repeat and rearrange them, with effects for single parts.\n- Jam Round: everyone makes a piece of the song, on one computer or in a lobby.\n- A real sampled grand piano, plus strings, a lead you can bend and more new instruments.\n- See your song three ways: clips, a playlist of every sound, or sheet music.\n\nBefore first start:\n- Early test build: expect rough edges, and save often.\n- Windows may warn about an unknown publisher, because the app is not signed yet.\n- New to music software? Take the short tutorial offered at the first start (also under Help).\n- Headphones are best when recording with a microphone. There is no built-in voice chat.",
+                      "exe":  "ComposerLab-0.12.0-windows-x64/ComposerLab.exe",
+                      "size":  46421154,
+                      "sha256":  "74c7883c9ad15edcb5ae7057552ad82b763030b8b12fefc086c5967ab4249eed",
+                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/composerlab-v0.12.0/composerlab-0.12.0-win64.zip",
+                      "icon":  "icons/composerlab.png"
                   }
               ],
     "launcher":  {
