@@ -70,21 +70,21 @@
                   {
                       "id":  "crashout",
                       "name":  "CrashOut",
-                      "version":  "0.0.2",
+                      "version":  "0.0.3",
                       "released":  "2026-12-28",
                       "description":  "Arcade destruction racer on a full-size map of central Pennsylvania. Every crash pays: wreck the scenery, wreck your rivals, wreck yourself, and come out faster.",
-                      "notes":  "- The download is about half the size of 0.0.1: every model, texture and sound now ships once.\n- The game has an icon in the launcher list.\n- The distant tree canopy, missing in 0.0.1, is back.\n\nWhat is in the game:\n- Roam a 1:1 map of central Pennsylvania by car, bike, boat, plane, helicopter or tank, with traffic and cyclists on the roads.\n- Track builder (F3 or the pause menu): place gates, re-roll the track, add rails, set pieces and jumps, press Drive to try it, then race twelve rivals.\n- Drive through most buildings: each kind needs a different hit and has its own inside. Trees give way, and every smash pays boost.\n- Tanks to find at the Boalsburg military museum; they fire solid rounds.\n- Night lights: headlight beams, street lamps and lit windows.\n- Two players see the same traffic, felled trees, opened buildings and tank shots.\n\nBefore first start:\n- Early test build: expect rough edges, an unfinished sound mix and unfinished areas.\n- Needs a recent graphics card and about 10 GB of free memory for the full map.\n- The first load of the big map takes a while.\n- Windows may warn that the publisher is unknown, because the game is not signed.",
+                      "notes":  "- NEW MAP (DEV) is now on the main menu for everyone: that is the way onto the full 1:1 map, where the track builder, tanks, traffic and breakable buildings are.\n- Developer mode is on for testers: every feature is open, and the game writes play logs and event screenshots on your PC so a crash can be looked into.\n- The download is about half the size of 0.0.1, and the game has an icon in the list.\n\nWhat is in the game:\n- Roam a 1:1 map of central Pennsylvania by car, bike, boat, plane, helicopter or tank, with traffic and cyclists on the roads.\n- Track builder (F3 or the pause menu): place gates, re-roll the track, add rails, set pieces and jumps, press Drive to try it, then race twelve rivals.\n- Drive through most buildings: each kind needs a different hit and has its own inside. Trees give way, and every smash pays boost.\n- Tanks to find at the Boalsburg military museum; they fire solid rounds.\n- Night lights: headlight beams, street lamps and lit windows.\n- Two players see the same traffic, felled trees, opened buildings and tank shots.\n\nBefore first start:\n- Early test build: expect rough edges, an unfinished sound mix and unfinished areas.\n- Needs a recent graphics card and about 10 GB of free memory for the full map.\n- The first load of the big map takes a while.\n- Windows may warn that the publisher is unknown, because the game is not signed.",
                       "exe":  "CrashOut.exe",
-                      "size":  2030006084,
-                      "sha256":  "db16f61dc9ac3da627f9c69d3a482ea6d2dcdf4ef37d5d60df2e528358a0ea19",
+                      "size":  2030006202,
+                      "sha256":  "387243c983f5ef69ee02ebf620ec1b5fc5b93d1a892aa36fc12a066457d401e6",
                       "parts":  [
                                     {
-                                        "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/crashout-v0.0.2/crashout-0.0.2-win64.zip.001",
+                                        "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/crashout-v0.0.3/crashout-0.0.3-win64.zip.001",
                                         "size":  1992294400
                                     },
                                     {
-                                        "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/crashout-v0.0.2/crashout-0.0.2-win64.zip.002",
-                                        "size":  37711684
+                                        "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/crashout-v0.0.3/crashout-0.0.3-win64.zip.002",
+                                        "size":  37711802
                                     }
                                 ],
                       "icon":  "icons/crashout.png"
