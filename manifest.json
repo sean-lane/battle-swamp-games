@@ -53,6 +53,19 @@
                       "sha256":  "74c7883c9ad15edcb5ae7057552ad82b763030b8b12fefc086c5967ab4249eed",
                       "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/composerlab-v0.12.0/composerlab-0.12.0-win64.zip",
                       "icon":  "icons/composerlab.png"
+                  },
+                  {
+                      "id":  "antigram",
+                      "name":  "AntiGram",
+                      "version":  "1.0.0",
+                      "released":  "2026-12-27",
+                      "description":  "A nonogram game of 37 mosaic murals in a temple that will not sit still. Every mural bends the rules a different way, and every picture is a classic book taken much too far.",
+                      "notes":  "- First release: 37 murals and 386 picture puzzles.\n- 36 rule sets, one per mural: mirrors, minefields, falling storeys, a heartbeat, a sea chart, a fencing duel, a music box and more.\n- The temple opens chamber by chamber. Later the slabs turn over and show a stranger back.\n- Solved pieces inlay into their mural, and some turn into a full picture.\n- Several murals hide a larger toy that grows as you solve: a tune, a tower, an ocean, a pair of scales.\n- Mouse, keyboard or gamepad.\n\nBefore first start:\n- Early test build: nobody outside the workshop has played it yet. Expect rough edges and uneven difficulty.\n- Each new rule shows a short lesson card first. Every puzzle can be solved by logic.\n- Settings has volume, fullscreen, and switches for screen shake and flashes.\n- Windows may warn that the publisher is unknown, because the game is not signed.",
+                      "exe":  "AntiGram.exe",
+                      "size":  55659566,
+                      "sha256":  "78759292ce7c2044b117da8ffdbb04c2c1512d5270bc9cccf828e9e30af6e91d",
+                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/antigram-v1.0.0/antigram-1.0.0-win64.zip",
+                      "icon":  "icons/antigram.png"
                   }
               ],
     "launcher":  {
