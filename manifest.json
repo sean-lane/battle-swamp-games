@@ -70,14 +70,23 @@
                   {
                       "id":  "crashout",
                       "name":  "CrashOut",
-                      "version":  "0.0.4",
+                      "version":  "0.0.5",
                       "released":  "2026-12-29",
                       "description":  "Arcade destruction racer on a full-size map of central Pennsylvania. Every crash pays: wreck the scenery, wreck your rivals, wreck yourself, and come out faster.",
-                      "notes":  "- New career on the 1:1 map: pick a wreck at the junkyard, choose a home, and earn money by smashing things and winning sprints.\n- Hidden vehicles all over the map: find one, beat its owner in a pink-slip sprint, and it is yours. Dealers, garages and gas stations are real places.\n- Thirty more vehicles, an upgrade shop with open hoods and trunks, paint, liveries, lights and horns, and a mastery challenge for each car.\n- Races open with a route card and camera work and end in slow motion at the line; restart or quit from the pause menu.\n- Most buildings now break open when hit hard enough, with rooms inside; trees shatter; many new crash sounds.\n- New places: a ski hill with lifts and runs, a car museum, a carnival yard, parking decks to drive through, and street lights only in towns.\n\nBefore first start:\n- Early test build: expect rough edges, missing sound mix and unfinished areas.\n- Needs a recent graphics card and about 10 GB of free memory for the full map.",
+                      "notes":  "- Stadium games: 30 launch-the-driver games at fairgrounds, fields, airstrips and on the lake, each the lock on a new vehicle. Smash the right things on the run-up, steer round the rest.\n- Five explosive demolition derbies, entered in your own car.\n- Six hang-glider ring runs from the ridges down into the valleys, with a sail to win on each.\n- 35 more vehicles: cars, trucks, boats, planes and helicopters.\n- Finds are hidden in garages, barns, hangars and boathouses you smash into. People by the road drop hints. Some finds come rusted until you take them to a garage.\n- Some pink slips now put you in the owner\u0027s odd vehicle; a few are sprints in your car against a boat, a plane or a helicopter.\n- Invite friends into stadium games and derbies and watch each other\u0027s runs. One winner takes the prize.\n- Traffic is back on the roads, with farm machines in the fields, deer in the woods and people in the towns.\n- This build cannot join online sessions hosted by older versions.",
                       "exe":  "CrashOut.exe",
-                      "size":  1808900834,
-                      "sha256":  "5a5beb56d083f834134e83acbcefcbce602907c9d83a1529a1aea56fa27f5f51",
-                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/crashout-v0.0.4/crashout-0.0.4-win64.zip",
+                      "size":  2023542246,
+                      "sha256":  "eee87f1cce70b75a4d7ddf5dc5b24d30e73f4f1a0d41b0cc28cc6697bfa1ce38",
+                      "parts":  [
+                                    {
+                                        "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/crashout-v0.0.5/crashout-0.0.5-win64.zip.001",
+                                        "size":  1992294400
+                                    },
+                                    {
+                                        "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/crashout-v0.0.5/crashout-0.0.5-win64.zip.002",
+                                        "size":  31247846
+                                    }
+                                ],
                       "icon":  "icons/crashout.png"
                   }
               ],
