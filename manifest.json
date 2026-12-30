@@ -70,21 +70,21 @@
                   {
                       "id":  "crashout",
                       "name":  "CrashOut",
-                      "version":  "0.0.5",
+                      "version":  "0.0.6",
                       "released":  "2026-12-29",
                       "description":  "Arcade destruction racer on a full-size map of central Pennsylvania. Every crash pays: wreck the scenery, wreck your rivals, wreck yourself, and come out faster.",
-                      "notes":  "- Stadium games: 30 launch-the-driver games at fairgrounds, fields, airstrips and on the lake, each the lock on a new vehicle. Smash the right things on the run-up, steer round the rest.\n- Five explosive demolition derbies, entered in your own car.\n- Six hang-glider ring runs from the ridges down into the valleys, with a sail to win on each.\n- 35 more vehicles: cars, trucks, boats, planes and helicopters.\n- Finds are hidden in garages, barns, hangars and boathouses you smash into. People by the road drop hints. Some finds come rusted until you take them to a garage.\n- Some pink slips now put you in the owner\u0027s odd vehicle; a few are sprints in your car against a boat, a plane or a helicopter.\n- Invite friends into stadium games and derbies and watch each other\u0027s runs. One winner takes the prize.\n- Traffic is back on the roads, with farm machines in the fields, deer in the woods and people in the towns.\n- This build cannot join online sessions hosted by older versions.",
+                      "notes":  "- Finding things: hidden cars, games and derbies now count as found when you drive past in sight of them. A card names the find, the map marks it, and FOUND in the pause list keeps them all.\n- Ricky Jickles walks the county with a metal detector. Stop by him and he rides along and points you at the nearest find.\n- Jump jets: three stages for any car, sold at the tuning shop. Hold J.\n- Upgrades: cheap cars take one stage, mid cars two, good cars all three. Parts cost more. Boost bottle, purge and gain each sit in their own place on the car.\n- Looks: pick first, then pay with APPLY. Paint costs money. A new RECORDS screen lists your distances, jumps and smashes, and goals open more colors and parts.\n- Fast travel costs money by distance and asks first. The garage trip home stays free.\n- Hold R, or reset twice, to be put on the nearest road.\n- Headlights light the road and the scenery and switch on by themselves at dusk. Honk twice to flash.\n- Stadium games launch when you press the button, never by themselves.\n- Trees slow you down by your weight, and smashing pays less. Exploding costs money.\n- More breaks: fairground and park fences, picnic tables, jails, hospitals, prisons, banks, courthouses and 300 more landmark buildings. Buildings are furnished wall to wall inside. Broken pools drain.\n- Map: icons on the minimap, lanes and trails drawn, 486 km of old railbeds to drive, glowing marks at gas pumps and shops, a rebuilt hospital, a dam at Warrior Ridge, fewer parked cars at big stores.\n- Fixed: online free roam hung while loading. Helipads and airfields no longer stack a second aircraft on yours; F boards what you own or starts its challenge.\n- The camera stays with the car inside buildings.\n- This build cannot join online sessions hosted by older versions.",
                       "exe":  "CrashOut.exe",
-                      "size":  2023542246,
-                      "sha256":  "eee87f1cce70b75a4d7ddf5dc5b24d30e73f4f1a0d41b0cc28cc6697bfa1ce38",
+                      "size":  2030660680,
+                      "sha256":  "44875132828043a277ba13f64be000d5e3b8a0cff053f95c1352a80062039693",
                       "parts":  [
                                     {
-                                        "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/crashout-v0.0.5/crashout-0.0.5-win64.zip.001",
+                                        "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/crashout-v0.0.6/crashout-0.0.6-win64.zip.001",
                                         "size":  1992294400
                                     },
                                     {
-                                        "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/crashout-v0.0.5/crashout-0.0.5-win64.zip.002",
-                                        "size":  31247846
+                                        "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/crashout-v0.0.6/crashout-0.0.6-win64.zip.002",
+                                        "size":  38366280
                                     }
                                 ],
                       "icon":  "icons/crashout.png"
