@@ -101,6 +101,19 @@
                       "sha256":  "a6b8d569a0d73aeef0b33cacae754b547a367f363233437714929ee4f53eb6de",
                       "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/battellords-v0.1.0/battellords-0.1.0-win64.zip",
                       "icon":  "icons/battellords.png"
+                  },
+                  {
+                      "id":  "chisel",
+                      "name":  "Chisel",
+                      "version":  "0.1.0",
+                      "released":  "2027-01-01",
+                      "description":  "A 3D modelling studio. Build props, rooms and characters from editable parts, then export them to Godot, Unity, Unreal or Blender.",
+                      "notes":  "- First test build.\n- Editable shapes, polygon tools, sculpting and materials.\n- 41 prefab parts that snap together.\n- Generated people with faces, hair, clothes and animation.\n- Turn photos into outlines and shapes.\n\nBefore first start:\n- Early test build: expect rough edges, and save often.\n- Windows may warn about an unknown publisher, because the app is not signed yet.\n- New to 3D? Take the short tutorial offered at the first start (also under Help).",
+                      "exe":  "ChiselStudio.exe",
+                      "size":  9497504,
+                      "sha256":  "0f0c00824b7964678e81ea19dd1b910bf5f26d6a3ee489310bc156afcfd4723b",
+                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/chisel-v0.1.0/chisel-0.1.0-win64.zip",
+                      "icon":  "icons/chisel.png"
                   }
               ],
     "launcher":  {
