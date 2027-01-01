@@ -149,14 +149,14 @@
             "id": "shop-display",
             "section": "Utilities",
             "name": "Shop Display",
-            "version": "1.2.0",
+            "version": "1.2.1",
             "released": "2027-01-01",
             "description": "Wall display of opening hours from a public calendar, for a Raspberry Pi.",
             "notes": "- Three new layouts: Big sign, Day dial, Changes board.\n- Fix events: correct an entry's title, type, colour or times, or hide it, from the Escape screen (kept on that board only).\n- Open blocks now stop where a closed entry begins; today's hours are shown once, inside the Open now block.\n- Remembers calendars used on a board; only one copy runs at a time.\n- In this launcher it only explains how to put the display on a Pi: copy the installed folder to a USB stick and run install.sh there.",
             "exe": "ShopDisplay.exe",
-            "size": 1917426,
-            "sha256": "2f842c966ce30b7c290c3d71933a5530c5dc1ec084da1282b5622a97259702cc",
-            "url": "shop-display/shop-display-1.2.0-win64.zip"
+            "size": 1917450,
+            "sha256": "5216972c714a95f5fa6ff51c8c80043263dd3fe0174d5798584c56149707eca0",
+            "url": "shop-display/shop-display-1.2.1-win64.zip"
         }
     ]
 }
