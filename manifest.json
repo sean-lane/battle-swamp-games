@@ -120,14 +120,14 @@
                   {
                       "id":  "five-carat",
                       "name":  "Five Carat",
-                      "version":  "0.1.0",
+                      "version":  "0.2.0",
                       "released":  "2027-01-01",
-                      "description":  "Five in a row, played with cut jewels on woven cloth. Two to four players share one screen, or play against the computer. Flank a pair to take it; five pairs also win.",
-                      "notes":  "- First test version.\n- Six ways to play, with an optional Last Stand rule.\n- Two to four players on one screen, and a computer opponent with three levels.\n- Seven boards and nine jewel cuts; some open as you finish games.\n\nBefore first start:\n- Early test version: nobody but the developer has played it yet.\n- Plays with mouse, keyboard or a gamepad.\n- Windows may warn that the publisher is unknown, because the game is not signed.",
+                      "description":  "Five in a row, played with cut jewels on woven cloth. Two to four players share one screen, play online, or play against the computer. Flank a pair to take it; five pairs also win.",
+                      "notes":  "- Play online with up to four players: host a game and share the room code, or join with a code. The computer can fill empty seats.\n- Optional turn timer, online and offline. When it runs out, a jewel drops on the open cross nearest the centre.\n- A Stats screen keeps your online results.\n- The move preview is easier to see.\n\nBefore first start:\n- Early test version. Online play has been tested on one network only; a connection between two homes may fail on some routers.\n- Playing online shows your IP address to the other players in the game.\n- Plays with mouse, keyboard or a gamepad.\n- Windows may warn that the publisher is unknown, because the game is not signed.",
                       "exe":  "FiveCarat.exe",
-                      "size":  40497615,
-                      "sha256":  "6109b2cb3bb5ba714ed1d9e43ba756ef0b3fd9e1303f6e7daea8a2960b40b949",
-                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/five-carat-v0.1.0/five-carat-0.1.0-win64.zip"
+                      "size":  40605601,
+                      "sha256":  "490bbaf4dc2665dbfe92cc600d32c252e37b25bed9ae6edb5f8d2d384af35e64",
+                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/five-carat-v0.2.0/five-carat-0.2.0-win64.zip"
                   }
               ],
     "launcher":  {
