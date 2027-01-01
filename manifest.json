@@ -119,10 +119,10 @@
                   }
               ],
     "launcher":  {
-                     "version":  "1.0.8",
-                     "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/launcher-v1.0.8/BattleSwampGamesLauncher.exe",
-                     "size":  132608,
-                     "sha256":  "cda877767994eefe319a1a441a17d42e0d1af76eab2e8218863c59ec46c3800c"
+                     "version":  "1.0.9",
+                     "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/launcher-v1.0.9/BattleSwampGamesLauncher.exe",
+                     "size":  133632,
+                     "sha256":  "2c249f130f8e8541f0226567c4b66378a59f4f9b463a5d9ff2cc5d44c9b32795"
                  },
     "shareUrl":  "https://github.com/sean-lane/battle-swamp-games/raw/main/BattleSwampGamesLauncher.exe",
     "services":  [
