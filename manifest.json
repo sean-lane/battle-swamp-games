@@ -93,14 +93,14 @@
                   {
                       "id":  "battellords",
                       "name":  "Battellords",
-                      "version":  "0.1.0",
-                      "released":  "2026-12-30",
+                      "version":  "0.1.1",
+                      "released":  "2027-01-01",
                       "description":  "Real-time strategy in loud battles where things blow apart. Pick one of four very different factions, build a base, earn War XP and bring down superweapons, dams and skyscrapers on your friends.",
-                      "notes":  "- First public test version.\n- Four factions that play nothing alike: the Regiment (radiation), the Absolution (shields), the Monastery (cloaking and lightning) and the Reclamation (magnets and junk).\n- Ten maps, including a dam that breaks, a megamall over a sinkhole, a subway, black ice and a skyline you can bring down, almost.\n- Two superweapons for every faction, plus command powers and a tech tree.\n- Skirmish against computer players, or play with friends online or on the same network.\n\nBefore first start:\n- Early test version: balance is a first guess, and some effects are unfinished.\n- The first match takes longest to load, because every effect is prepared before you start.\n- Bright flashes: the nuke turns the whole screen white for a moment.\n- The biggest battles can drop the frame rate.\n- Windows may warn that the publisher is unknown, because the game is not signed.",
+                      "notes":  "- Clearer descriptions for units, buildings, abilities, powers and research: they now say who is affected, how far and by how much.\n- Plainer map descriptions.\n- Powers and superweapons that also hit your own units now say so.\n- To play together, everyone needs this version. It cannot join games hosted on 0.1.0.\n\nBefore first start:\n- Early test version: balance is a first guess, and some effects are unfinished.\n- The first match takes longest to load, because every effect is prepared before you start.\n- Bright flashes: the nuke turns the whole screen white for a moment.\n- The biggest battles can drop the frame rate.\n- Windows may warn that the publisher is unknown, because the game is not signed.",
                       "exe":  "Battellords.exe",
-                      "size":  125474079,
-                      "sha256":  "a6b8d569a0d73aeef0b33cacae754b547a367f363233437714929ee4f53eb6de",
-                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/battellords-v0.1.0/battellords-0.1.0-win64.zip",
+                      "size":  125474277,
+                      "sha256":  "90333b5a716e836b7c318d4d95c07e207041bfe58bb71024fe19466c60d2fc56",
+                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/battellords-v0.1.1/battellords-0.1.1-win64.zip",
                       "icon":  "icons/battellords.png"
                   },
                   {
