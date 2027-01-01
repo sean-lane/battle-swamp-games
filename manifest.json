@@ -43,6 +43,7 @@
                   },
                   {
                       "id":  "composerlab",
+                      "section":  "Utilities",
                       "name":  "ComposerLab",
                       "version":  "0.12.0",
                       "released":  "2026-12-27",
@@ -104,6 +105,7 @@
                   },
                   {
                       "id":  "chisel",
+                      "section":  "Utilities",
                       "name":  "Chisel",
                       "version":  "0.1.0",
                       "released":  "2027-01-01",
