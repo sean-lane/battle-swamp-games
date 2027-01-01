@@ -131,5 +131,20 @@
                          "url":  "https://rendezvous.battleswamp.workers.dev/",
                          "expect":  "rendezvous"
                      }
-                 ]
+                 ],
+    "hiddenGames":  [
+        {
+            "id": "shop-display",
+            "section": "Utilities",
+            "name": "Shop Display",
+            "version": "1.1.0",
+            "released": "2027-01-01",
+            "description": "Wall display of opening hours from a public calendar, for a Raspberry Pi.",
+            "notes": "- First build for Raspberry Pi shop display boards.\n- In this launcher it only explains how to put the display on a Pi: copy the installed folder to a USB stick and run install.sh there.\n- Boards installed this way update themselves from here.",
+            "exe": "ShopDisplay.exe",
+            "size": 1906597,
+            "sha256": "9f71c1349ab431ccd14081566afa3e41d16e8e1b1058f986e7118f15e91b5b41",
+            "url": "shop-display/shop-display-1.1.0-win64.zip"
+        }
+    ]
 }
