@@ -116,6 +116,18 @@
                       "sha256":  "0f0c00824b7964678e81ea19dd1b910bf5f26d6a3ee489310bc156afcfd4723b",
                       "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/chisel-v0.1.0/chisel-0.1.0-win64.zip",
                       "icon":  "icons/chisel.png"
+                  },
+                  {
+                      "id":  "five-carat",
+                      "name":  "Five Carat",
+                      "version":  "0.1.0",
+                      "released":  "2027-01-01",
+                      "description":  "Five in a row, played with cut jewels on woven cloth. Two to four players share one screen, or play against the computer. Flank a pair to take it; five pairs also win.",
+                      "notes":  "- First test version.\n- Six ways to play, with an optional Last Stand rule.\n- Two to four players on one screen, and a computer opponent with three levels.\n- Seven boards and nine jewel cuts; some open as you finish games.\n\nBefore first start:\n- Early test version: nobody but the developer has played it yet.\n- Plays with mouse, keyboard or a gamepad.\n- Windows may warn that the publisher is unknown, because the game is not signed.",
+                      "exe":  "FiveCarat.exe",
+                      "size":  40497615,
+                      "sha256":  "6109b2cb3bb5ba714ed1d9e43ba756ef0b3fd9e1303f6e7daea8a2960b40b949",
+                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/five-carat-v0.1.0/five-carat-0.1.0-win64.zip"
                   }
               ],
     "launcher":  {
