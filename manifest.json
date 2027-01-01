@@ -71,21 +71,21 @@
                   {
                       "id":  "crashout",
                       "name":  "CrashOut",
-                      "version":  "0.0.8",
-                      "released":  "2026-12-30",
+                      "version":  "0.0.9",
+                      "released":  "2027-01-01",
                       "description":  "Arcade destruction racer on a full-size map of central Pennsylvania. Every crash pays: wreck the scenery, wreck your rivals, wreck yourself, and come out faster.",
-                      "notes":  "- Regions: a new career starts in Huntingdon or Alexandria and stays there until you buy racing licenses. A striped curtain marks each line; stop at it to buy the next region. The first license costs $25,000 and each one after costs $10,000 more. Saves from before this version own every region.\n- Finish a region for $25,000: run its events, see its landmarks and smash its groundhogs. Events, dealer prices and rivals get harder the farther you buy from your start town.\n- Groundhogs: 388 lawn groundhogs stand around the map, 25 to 43 per region. Each pays a little, each region hides one boss that pays more, and clearing a region opens its own paints.\n- The garage lists your latest unlocks.\n- Ricky Jickles now works by region, rests four minutes after a ride, has about 160 new lines, and has started talking about buried treasure.\n- Shoopz and the other chain stations show their own names on the map and in search. Two Shoopz that were bare lots now have store, canopy and pumps, and long canopies are lit end to end.\n- State College has its movie theaters: five houses with marquees, lobbies and a hall you can drive through, and a drive-in on Benner Pike.\n- Campus: the covered walks between the dormitories are roofs on posts you can drive under and knock down, and 23 buildings got corrected roofs, heights or shapes. Carports and picnic shelters everywhere are now roofs on posts too.",
+                      "notes":  "- Three crash events are on the map. Drive your own car off a ramp, knock out the striped posts and bring the whole scene down. Each extra structure that falls in the same run multiplies the score, you get three tries, and your best one counts.\n- Crane Season, on the building lots east of State College: drop a tower crane across two half-built parking decks.\n- Last Shift, on the old colliery ground at Broad Top: topple three coal silos into the breaker and its conveyor.\n- Loose Wheel, in the back field of the fair at Centre Hall: knock a Ferris wheel off its legs and roll it down the midway.\n- The camera cuts to the collapse while it happens. After your car lands, the launch button gives it one push in the direction you steer.",
                       "exe":  "CrashOut.exe",
-                      "size":  2087500789,
-                      "sha256":  "74512ac7d2975a92d6d50a321e76dc6b93995fadd6cf58ad6658dba72820e2ac",
+                      "size":  2087603677,
+                      "sha256":  "b46fdf52780fe820f82be8e5bf076839098f2ce2aa9928a438f3f5759a666fd1",
                       "parts":  [
                                     {
-                                        "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/crashout-v0.0.8/crashout-0.0.8-win64.zip.001",
+                                        "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/crashout-v0.0.9/crashout-0.0.9-win64.zip.001",
                                         "size":  1992294400
                                     },
                                     {
-                                        "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/crashout-v0.0.8/crashout-0.0.8-win64.zip.002",
-                                        "size":  95206389
+                                        "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/crashout-v0.0.9/crashout-0.0.9-win64.zip.002",
+                                        "size":  95309277
                                     }
                                 ],
                       "icon":  "icons/crashout.png"
@@ -133,18 +133,18 @@
                      }
                  ],
     "hiddenGames":  [
-        {
-            "id": "shop-display",
-            "section": "Utilities",
-            "name": "Shop Display",
-            "version": "1.1.0",
-            "released": "2027-01-01",
-            "description": "Wall display of opening hours from a public calendar, for a Raspberry Pi.",
-            "notes": "- First build for Raspberry Pi shop display boards.\n- In this launcher it only explains how to put the display on a Pi: copy the installed folder to a USB stick and run install.sh there.\n- Boards installed this way update themselves from here.",
-            "exe": "ShopDisplay.exe",
-            "size": 1906597,
-            "sha256": "9f71c1349ab431ccd14081566afa3e41d16e8e1b1058f986e7118f15e91b5b41",
-            "url": "shop-display/shop-display-1.1.0-win64.zip"
-        }
-    ]
+                        {
+                            "id":  "shop-display",
+                            "section":  "Utilities",
+                            "name":  "Shop Display",
+                            "version":  "1.1.0",
+                            "released":  "2027-01-01",
+                            "description":  "Wall display of opening hours from a public calendar, for a Raspberry Pi.",
+                            "notes":  "- First build for Raspberry Pi shop display boards.\n- In this launcher it only explains how to put the display on a Pi: copy the installed folder to a USB stick and run install.sh there.\n- Boards installed this way update themselves from here.",
+                            "exe":  "ShopDisplay.exe",
+                            "size":  1906597,
+                            "sha256":  "9f71c1349ab431ccd14081566afa3e41d16e8e1b1058f986e7118f15e91b5b41",
+                            "url":  "shop-display/shop-display-1.1.0-win64.zip"
+                        }
+                    ]
 }
