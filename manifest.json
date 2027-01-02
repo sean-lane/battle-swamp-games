@@ -128,6 +128,18 @@
                       "size":  40605747,
                       "sha256":  "4471c1e9ad021abba872311bac9bfb068112945a92414df6fa4a12f6ad46753d",
                       "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/five-carat-v0.2.1/five-carat-0.2.1-win64.zip"
+                  },
+                  {
+                      "id":  "treehouse-league",
+                      "name":  "Treehouse League",
+                      "version":  "0.1.0",
+                      "released":  "2027-01-01",
+                      "description":  "A collection of board, card, retro and yard games from around the world, for one device or online. Early test build: 31 games are open and the rest are still sealed crates.",
+                      "notes":  "First test build (0.1.0).\n- 31 games are open; sealed crates on the collection are not finished yet.\n- Nothing has been tested on a handheld or by players yet: expect rough edges.\n- The first start takes a while.",
+                      "exe":  "TreehouseLeague.exe",
+                      "size":  225919051,
+                      "sha256":  "4f92604d5387d97ef7306f77f99c10bd3c64958e520bd7315d87213c19a08cd7",
+                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/treehouse-league-v0.1.0/treehouse-league-0.1.0-win64.zip"
                   }
               ],
     "launcher":  {
