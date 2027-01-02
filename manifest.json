@@ -44,15 +44,15 @@
                   {
                       "id":  "composerlab",
                       "name":  "ComposerLab",
-                      "version":  "0.13.0",
+                      "version":  "0.14.0",
                       "released":  "2027-01-01",
                       "description":  "A music studio for making songs with friends. Build tracks with synths, drums, recordings and effects, then join a lobby to hear and remix each other\u0027s work.",
-                      "notes":  "- New wind sounds on the Lead instrument: jazz flute, clarinet, muted trumpet and tenor sax.\n- New Brushes drum kit for jazz and lounge: brush taps and sweeps, congas and claves.\n\nBefore first start:\n- Early test build: expect rough edges, and save often.\n- Windows may warn about an unknown publisher, because the app is not signed yet.\n- New to music software? Take the short tutorial offered at the first start (also under Help).\n- Headphones are best when recording with a microphone. There is no built-in voice chat.",
-                      "exe":  "ComposerLab-0.13.0-windows-x64/ComposerLab.exe",
-                      "size":  46424645,
-                      "sha256":  "185014ef84e0cd03decf47ab2ea755c2a71cbf4a408505705ad87f5deb121610",
+                      "notes":  "- Songs can now contain microtones, such as quarter tones, and every built-in pitched instrument plays them. There is no control for editing them yet.\n- In a lobby, everyone needs this version to open songs that use microtones.\n\nBefore first start:\n- Early test build: expect rough edges, and save often.\n- Windows may warn about an unknown publisher, because the app is not signed yet.\n- New to music software? Take the short tutorial offered at the first start (also under Help).\n- Headphones are best when recording with a microphone. There is no built-in voice chat.",
+                      "exe":  "ComposerLab-0.14.0-windows-x64/ComposerLab.exe",
+                      "size":  46427525,
+                      "sha256":  "2fc19e2b2f2efb53a732aa7a21d06b687e6291b8048247025a85f8f2e3164c06",
                       "section":  "Utilities",
-                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/composerlab-v0.13.0/composerlab-0.13.0-win64.zip",
+                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/composerlab-v0.14.0/composerlab-0.14.0-win64.zip",
                       "icon":  "icons/composerlab.png"
                   },
                   {
