@@ -93,14 +93,14 @@
                   {
                       "id":  "battellords",
                       "name":  "Battellords",
-                      "version":  "0.1.1",
-                      "released":  "2027-01-01",
+                      "version":  "0.1.2",
+                      "released":  "2027-01-02",
                       "description":  "Real-time strategy in loud battles where things blow apart. Pick one of four very different factions, build a base, earn War XP and bring down superweapons, dams and skyscrapers on your friends.",
-                      "notes":  "- Clearer descriptions for units, buildings, abilities, powers and research: they now say who is affected, how far and by how much.\n- Plainer map descriptions.\n- Powers and superweapons that also hit your own units now say so.\n- To play together, everyone needs this version. It cannot join games hosted on 0.1.0.\n\nBefore first start:\n- Early test version: balance is a first guess, and some effects are unfinished.\n- The first match takes longest to load, because every effect is prepared before you start.\n- Bright flashes: the nuke turns the whole screen white for a moment.\n- The biggest battles can drop the frame rate.\n- Windows may warn that the publisher is unknown, because the game is not signed.",
+                      "notes":  "- Choose your commander powers yourself: they have their own tab (F3), and you pick the first one at the start.\n- Choose where you start on the map, in the lobby and in skirmish.\n- A beaten player can watch the rest of the match.\n- Armies spread out more, and large units get out of a base more easily.\n- Much less debris, and every faction\u0027s machines now die in their own way.\n- Unit tooltips explain special mechanics in blue, and building tooltips say what each building gives you.\n- Starting iron deposits hold twice as much.\n- Production buildings queue up to ten units.\n- New upgrade for a wider build area, for the factions that need one.\n- New workers stay at the drop-off where they were built.\n- Your only headquarters can no longer be sold.\n- Chat names use player colours, and everyone in the lobby sees the countdown.\n- To play together, everyone needs this version. It cannot join games hosted on 0.1.1.\n\nBefore first start:\n- Early test version: balance is a first guess, and some effects are unfinished.\n- The first match takes longest to load, because every effect is prepared before you start.\n- Bright flashes: the nuke turns the whole screen white for a moment.\n- The biggest battles can drop the frame rate.\n- Windows may warn that the publisher is unknown, because the game is not signed.",
                       "exe":  "Battellords.exe",
-                      "size":  125474277,
-                      "sha256":  "90333b5a716e836b7c318d4d95c07e207041bfe58bb71024fe19466c60d2fc56",
-                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/battellords-v0.1.1/battellords-0.1.1-win64.zip",
+                      "size":  125557660,
+                      "sha256":  "2458e2765cbd3adb8afc2a042af14693efa99141bcf8db36a22e7f67a9b835f3",
+                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/battellords-v0.1.2/battellords-0.1.2-win64.zip",
                       "icon":  "icons/battellords.png"
                   },
                   {
