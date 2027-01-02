@@ -118,18 +118,6 @@
                       "icon":  "icons/chisel.png"
                   },
                   {
-                      "id":  "five-carat",
-                      "name":  "Five Carat",
-                      "version":  "0.2.1",
-                      "released":  "2027-01-01",
-                      "description":  "Five in a row, played with cut jewels on woven cloth. Two to four players share one screen, play online, or play against the computer. Flank a pair to take it; five pairs also win.",
-                      "notes":  "- On touch screens, one tap now counts once. Before, a tap on a button could count twice.\n\nFrom 0.2.0:\n- Play online with up to four players: host a game and share the room code, or join with a code. The computer can fill empty seats.\n- Optional turn timer, online and offline. When it runs out, a jewel drops on the open cross nearest the centre.\n- A Stats screen keeps your online results.\n\nBefore first start:\n- Early test version. Online play has been tested on one network only; a connection between two homes may fail on some routers.\n- Playing online shows your IP address to the other players in the game.\n- Plays with mouse, keyboard or a gamepad.\n- Windows may warn that the publisher is unknown, because the game is not signed.",
-                      "exe":  "FiveCarat.exe",
-                      "size":  40605747,
-                      "sha256":  "4471c1e9ad021abba872311bac9bfb068112945a92414df6fa4a12f6ad46753d",
-                      "url":  "https://github.com/sean-lane/battle-swamp-games/releases/download/five-carat-v0.2.1/five-carat-0.2.1-win64.zip"
-                  },
-                  {
                       "id":  "treehouse-league",
                       "name":  "Treehouse League",
                       "version":  "0.1.0",
